@@ -1,12 +1,10 @@
 {
-  "name": "@camoneart/maestro",
+  "name": "@iflow-mcp/camoneart-maestro",
   "version": "5.0.0",
   "description": "A CLI tool that conducts Git worktrees like an orchestra and accelerates parallel development with Claude Code",
   "type": "module",
   "bin": {
-    "maestro": "./dist/cli.js",
-    "mst": "./dist/cli.js",
-    "maestro-mcp-server": "./dist/mcp/server.js"
+    "iflow-mcp_camoneart-maestro": "./dist/mcp/server.js"
   },
   "files": [
     "dist",
